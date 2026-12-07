@@ -1,6 +1,6 @@
 # 💧 AquaSense: Automated Public Tap Management System
 
-AquaSense is a conceptual IoT and AI-driven solution designed to prevent public water wastage from open, dripping, or unattended taps in high-traffic urban and rural spaces. Inspired by concepts explored during the **1M1B & IBM SkillsBuild AI for Sustainability Internship**[cite: 1].
+AquaSense is a conceptual IoT and AI-driven solution designed to prevent public water wastage from open, dripping, or unattended taps in high-traffic urban and rural spaces. Inspired by concepts explored during the **1M1B & IBM SkillsBuild AI for Sustainability Internship**
 
 ## 🎯 Problem Statement
 Public taps frequently suffer from continuous water wastage due to valves left open, slow leaks, and lack of real-time monitoring—leading to significant daily losses of clean water.
